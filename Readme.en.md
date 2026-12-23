@@ -22,7 +22,7 @@ Documentation
 
 **Cite**  
 <!-- CITATION_START: {"citation_style": "apa", "markdown_style": "plain"} -->
-Robert Koch Institute, & Federal Environment Agency. (2026). Wastewater Surveillance AMELAG - Weekly Report. Zenodo. [https://doi.org/10.5281/zenodo.25294850](https://doi.org/10.5281/zenodo.25294850)
+Robert Koch Institute, & Federal Environment Agency. (2026). Wastewater Surveillance AMELAG - Weekly Report. Zenodo. [https://doi.org/10.5281/zenodo.25569309](https://doi.org/10.5281/zenodo.25569309)
 <!-- CITATION_END -->
 
 
@@ -68,7 +68,7 @@ Here you can find the interactive weekly report with the epidemiological evaluat
 It is based on the AMELAG wastewater surveillance data, which is available as open data:
 
 <!-- CITATION_START: {"citation_style": "apa", "markdown_style": "quote", "publication_name": "Abwassersurveillance_AMELAG"} -->
-> Robert Koch Institute, & Federal Environment Agency. (2026). Wastewater Surveillance AMELAG [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.25288853](https://doi.org/10.5281/zenodo.25288853)
+> Robert Koch Institute, & Federal Environment Agency. (2026). Wastewater Surveillance AMELAG [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.25565235](https://doi.org/10.5281/zenodo.25565235)
 <!-- CITATION_END -->  
 
 
